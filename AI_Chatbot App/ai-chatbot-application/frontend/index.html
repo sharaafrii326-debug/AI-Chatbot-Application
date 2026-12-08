@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A conversational AI chatbot application.">
+  <title>Nova AI — Chat Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span><span>Nova AI</span></div>
+      <button id="new-chat-button" class="new-chat-button">＋ <span>New chat</span></button>
+      <div class="sidebar-note">
+        <span class="note-icon">✧</span>
+        <p>Your AI assistant for ideas, learning and everyday questions.</p>
+      </div>
+      <div class="sidebar-bottom">Powered by Gemini</div>
+    </aside>
+
+    <section class="chat-panel">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">AI ASSISTANT</div>
+          <h1>Chat with Nova</h1>
+        </div>
+        <button id="clear-button" class="clear-button" title="Clear conversation">Clear chat</button>
+      </header>
+
+      <section id="welcome" class="welcome">
+        <div class="welcome-symbol">✦</div>
+        <h2>How can I help you today?</h2>
+        <p>Ask a question, explore an idea, or continue a conversation.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain artificial intelligence in simple words.">
+            <span>✧</span><span><b>Learn something</b><small>Explain AI in simple words</small></span>
+          </button>
+          <button class="suggestion" data-prompt="Give me a beginner-friendly Python project idea.">
+            <span>⌘</span><span><b>Build a project</b><small>Find a beginner-friendly idea</small></span>
+          </button>
+          <button class="suggestion" data-prompt="Help me create a study plan for this week.">
+            <span>▤</span><span><b>Plan my work</b><small>Create a weekly study plan</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section id="messages" class="messages" aria-live="polite"></section>
+
+      <div class="composer-wrap">
+        <form id="chat-form" class="composer">
+          <textarea id="message-input" rows="1" maxlength="4000"
+            placeholder="Message Nova..." aria-label="Type your message"></textarea>
+          <button id="send-button" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="disclaimer">Nova can make mistakes. Check important information.</p>
+      </div>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
